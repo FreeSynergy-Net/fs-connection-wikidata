@@ -8,3 +8,4 @@ These are the open items for this repo.
 - [ ] licence files like the sibling repos
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Wikidata connection item MV-5 · Item MV-5 for the Wikidata connection
