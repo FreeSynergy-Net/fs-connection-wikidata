@@ -9,3 +9,4 @@ These are the open items for this repo.
 
 Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Wikidata connection item MV-5 · Item MV-5 for the Wikidata connection
+- [ ] 21.12. The repo has no CI workflow · pushes and branches run no check at all; add the shared check and Windows jobs before the first code lands
